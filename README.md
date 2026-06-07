@@ -70,23 +70,51 @@ https://dummyjson.com/products
 
 ## 📸 Evidencias
 
+Se muestra la instalación de dependencias y configuración inicial del proyecto con Vite, React y las librerías necesarias.
+
 ### Instalación del proyecto
 
 ![Instalación](./docs/instalacion.png)
 
 ### Página principal (Home)
 
+Interfaz principal de la aplicación donde se presenta el catálogo de productos obtenidos desde la API.
+
 ![Home](./docs/evidencia-home.png)
 
 ### Listado de productos
 
+Vista donde se muestran los productos consumidos desde la API, incluyendo información básica como nombre, precio e imagen y se filtran por categorias.
+
 ![Listado de Productos](./docs/listado-productos.png)
+
+
+### Aplicación desplegada en Vercel
+
+Evidencia del proyecto desplegado y accesible desde la web.
+
+![Deploy](./docs/app-vercell.png)
+
+
+
+### Página principal (Home en Vercel)
+Versión desplegada del Home en Vercel, mostrando la interfaz final en producción.
+
+![Home](./docs/app-vercel-home.png)
+
+---
+
+### Listado de productos en Vercel
+Vista del catálogo de productos funcionando en el entorno desplegado en Vercel.
+![Listado](./docs/app-vercel-listado.png)
+
+
 
 ---
 
 ## 🚀 Deploy
 
-
+- https://fakestore-react-pi.vercel.app/
 
 ---
 
@@ -95,6 +123,7 @@ https://dummyjson.com/products
 Agregar enlace del video de YouTube aquí:
 
 
+- https://youtu.be/QZhVKLRrROY
 
 ---
 
